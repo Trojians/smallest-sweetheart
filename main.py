@@ -1,4 +1,5 @@
 import json,os,re
+os.umask(0o22)
 W=re.compile(r'[^\W_]+').findall
 M={'happy':'yay','sad':'hug','tired':'nap','anxious':'calm','angry':'vent','excited':'hype','lonely':'alone','bored':'game'}
 N=lambda s:[w for w in W(s)if w!='I'and w[0].isupper()]
